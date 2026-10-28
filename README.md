@@ -13,7 +13,7 @@ My Claude Code status line, portable across Windows, macOS and Linux.
 ## Install on a new device
 
 ```bash
-git clone git@github.com:juandronm/claude-config.git ~/claude-config
+git clone https://github.com/juandronm/claude-config.git ~/claude-config
 bash ~/claude-config/install.sh
 ```
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Install the Claude Code status line on this machine.
-#   git clone git@github.com:juandronm/claude-config.git ~/claude-config
+#   git clone https://github.com/juandronm/claude-config.git ~/claude-config
 #   bash ~/claude-config/install.sh
 # Windows: run it in Git Bash. Needs perl (ships with Git for Windows, macOS, Linux).
 set -euo pipefail
