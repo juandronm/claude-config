@@ -1,0 +1,48 @@
+{
+   "agentPushNotifEnabled" : true,
+   "autoUpdatesChannel" : "latest",
+   "enabledPlugins" : {
+      "c-level-skills@claude-code-skills" : true,
+      "caveman@anthropic-plugin-directory" : true,
+      "engineering-advanced-skills@claude-code-skills" : true,
+      "engineering-skills@claude-code-skills" : true,
+      "green-grove@local-mods" : true,
+      "pm-skills@claude-code-skills" : true,
+      "ponytail@ponytail" : true
+   },
+   "extraKnownMarketplaces" : {
+      "claude-code-skills" : {
+         "source" : {
+            "repo" : "alirezarezvani/claude-skills",
+            "source" : "github"
+         }
+      },
+      "local-mods" : {
+         "source" : {
+            "path" : "__HOME__/claude-plugins/green-grove",
+            "source" : "directory"
+         }
+      },
+      "ponytail" : {
+         "source" : {
+            "repo" : "DietrichGebert/ponytail",
+            "source" : "github"
+         }
+      }
+   },
+   "model" : "opus",
+   "pluginConfigs" : {
+      "ponytail@ponytail" : {
+         "options" : {
+            "ledger" : true,
+            "sendNames" : true
+         }
+      }
+   },
+   "statusLine" : {
+      "command" : "perl \"$HOME/.claude/statusline.pl\"",
+      "type" : "command"
+   },
+   "theme" : "dark-ansi",
+   "tui" : "fullscreen"
+}

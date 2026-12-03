@@ -1,6 +1,6 @@
 # claude-config
 
-My Claude Code status line, portable across Windows, macOS and Linux.
+My Claude Code setup (status line, settings, plugins, skills, CLAUDE.md), portable across Windows, macOS and Linux.
 
 ```
 (homeops) PS C:\...\homeops> | Opus | main | 5h:12% (14:16), 7d:40% (Sun 11:16)
@@ -10,17 +10,31 @@ My Claude Code status line, portable across Windows, macOS and Linux.
 - Model in cyan, git branch in green
 - Usage limits in orange, reset times in red (local time)
 
-## What the installer does
+## What is in here
 
-`install.sh` copies `statusline.pl` to `~/.claude/`, backs up
-`~/.claude/settings.json` to `settings.json.bak`, sets only the `statusLine`
-key (all other settings are kept), and prints a sample line.
+| Path | Goes to |
+|------|---------|
+| `statusline.pl`, `claude/statusline.ps1` | `~/.claude/` |
+| `claude/CLAUDE.md` | `~/.claude/CLAUDE.md` (old one backed up to `.bak`) |
+| `claude/skills/` (graphify) | `~/.claude/skills/` |
+| `plugins/green-grove` (local plugin) | `~/claude-plugins/` |
+| `claude/settings.json` | merged into `~/.claude/settings.json` (backup in `settings.json.bak`) |
+
+The settings carry the plugin marketplaces (`extraKnownMarketplaces`) and the
+enabled plugins (`enabledPlugins`), so plugins are not copied: Claude Code
+re-downloads them after a restart. Settings that exist only on the new machine
+are kept; keys from this repo win.
+
+Not synced on purpose: credentials, history, per-project memory,
+`settings.local.json` and the `autoMode` block (machine and repo specific).
+
+After installing:
+
+- `caveman` comes from the Anthropic plugin directory: if it does not appear,
+  reinstall it with `/plugin`.
+- The graphify skill needs its Python package: `pip install graphifyy`.
 
 Needs: `git`, `bash`, `perl` with the `JSON::PP` module (core Perl module).
-
-> This repo is **private**, so cloning asks you to sign in. Easiest way:
-> install the GitHub CLI and run `gh auth login` first, then use
-> `gh repo clone juandronm/claude-config ~/claude-config` instead of `git clone`.
 
 ## Install on Windows
 
@@ -78,7 +92,8 @@ echo '{"model":{"display_name":"Opus"},"workspace":{"current_dir":"'"$PWD"'"}}' 
 
 ## Update
 
-Edit `statusline.pl` here, commit, push. On other devices:
+After changing your setup, copy the changed files from `~/.claude/` into this
+repo (same paths as the table above), commit, push. On other devices:
 
 ```bash
 cd ~/claude-config && git pull && bash install.sh
