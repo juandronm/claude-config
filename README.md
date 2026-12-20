@@ -32,7 +32,7 @@ After installing:
 
 - `caveman` comes from the Anthropic plugin directory: if it does not appear,
   reinstall it with `/plugin`.
-- The graphify skill needs its Python package: `pip install graphifyy`.
+- The graphify skill needs its Python package: `pip install graphifyy==0.9.99`.
 - `ralph-loop` needs `jq` to loop: `winget install jqlang.jq`, `brew install jq`,
   or your Linux package manager.
 
