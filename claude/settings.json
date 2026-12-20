@@ -8,12 +8,19 @@
       "engineering-skills@claude-code-skills" : true,
       "green-grove@local-mods" : true,
       "pm-skills@claude-code-skills" : true,
-      "ponytail@ponytail" : true
+      "ponytail@ponytail" : true,
+      "ralph-loop@claude-plugins-official" : true
    },
    "extraKnownMarketplaces" : {
       "claude-code-skills" : {
          "source" : {
             "repo" : "alirezarezvani/claude-skills",
+            "source" : "github"
+         }
+      },
+      "claude-plugins-official" : {
+         "source" : {
+            "repo" : "anthropics/claude-plugins-official",
             "source" : "github"
          }
       },
